@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "亮紫色像素数字下方，机械爪沿轨道滑行，夹起一只绿色小熊。小熊眨眨眼，轻轻摇晃后弹回玩偶堆。\n\n上排为小时，下排为分钟。亮屏时自动播放抓熊动画。顶部三颗爱心随剩余电量逐渐变空，电量降至百分之十五及以下时变红。息屏时仅保留紫色时间。",
+    "icon" : "media/icon.png",
+    "id" : "979888456845",
+    "name" : "像素抓抓乐",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
